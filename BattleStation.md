@@ -1,0 +1,1 @@
+The BattleStation is the main control application of the ROV. It's written in Qt5 with C++ and QML.
